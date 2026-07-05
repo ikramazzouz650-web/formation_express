@@ -1,0 +1,39 @@
+1        ---------- -        1
+gerant                     company
+nom                         name
+email                       local
+---                         ----
+                            gerantid
+gerant:50
+
+
+
+* ------------------------------ 1
+etudiant                        univ
+
+nom                              name
+email
+.....                            ....
+iduniv
+
+
+1 --------------------- *
+user                    car
+                        userid
+
+
+user *   ----------------  *  formtaions
+ 
+
+
+
+userformation
+  userid
+  formationid
+  ispayer
+
+
+
+
+user 1------------------ * post
+                            userid
